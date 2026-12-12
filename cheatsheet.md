@@ -5,7 +5,7 @@ layout: default
 
 # [Windows Artifacts](./Windows-artifacts.html)
 
-# [Windows Event IDs](./Windows-eventids.html)
+# [Windows Event IDs](./Windows-event-ids.html)
 
 # [Windows Registry](./Windows-registry.html)
 
