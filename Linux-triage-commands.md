@@ -75,8 +75,7 @@ Check `docker ps -a`, `docker images`, and mounted volumes. A container with the
 
 # Linux commands for DFIR
 
-A command reference for collecting evidence and scoping an incident on a Linux host. For the investigation order and what attackers commonly leave behind, see [linux-triage.md](linux-triage.md).
-
+A command reference for collecting evidence and scoping an incident on a Linux host. 
 > **Safety first.**
 > - Commands run on a live compromised host can be subverted by a rootkit or altered binaries, and they change access times. Where possible use a trusted static toolset from external media, or collect with your EDR or a forensic agent.
 > - Write output to an evidence location (external disk or remote share), not the suspect disk. Hash what you collect.
