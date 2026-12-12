@@ -170,7 +170,7 @@ Get-ChildItem C:\Windows\Prefetch -Filter *.pf | Sort-Object LastWriteTime -Desc
 Get-ItemProperty 'HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*', 'HKLM:\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall\*' |
   Select-Object DisplayName, DisplayVersion, Publisher, InstallDate | Sort-Object InstallDate -Descending
 ```
-Parse Prefetch, Amcache and ShimCache with dedicated tools from a collected copy. See [windows-artifacts.md](windows-artifacts.md).
+Parse Prefetch, Amcache and ShimCache with dedicated tools from a collected copy. 
 
 ## 9. Defender and security tooling
 ```powershell
