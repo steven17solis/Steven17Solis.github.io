@@ -12,4 +12,4 @@ layout: default
 
 # [Windows Persistence](./Windows-persistence.html)
 
-# [Linux Triage and Commands](./Linux-triage-commands.html)
+# [Linux](./Linux-triage-commands.html)
