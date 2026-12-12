@@ -144,7 +144,7 @@ vssadmin list shadows
 ```
 Get-WinEvent -FilterHashtable @{LogName='Security';Id=4624,4625;StartTime=(Get-Date).AddDays(-1)} -MaxEvents 40 | Select TimeCreated,Id | Format-Table -Auto
 ```
-More on these in [windows-powershell-cmd-commands.md](windows-powershell-cmd-commands.md).
+
 
 ## 3. Linux and macOS hosts
 Available commands differ from Windows, and `runscript` uses a shell (bash) instead of PowerShell. Use `help` on the host first. Typical read-only examples with `runscript -Raw`:
@@ -156,7 +156,7 @@ crontab -l; ls -la /etc/cron*
 systemctl list-unit-files --state=enabled
 find / -xdev -type f -mtime -2 2>/dev/null | head -100
 ```
-The full command list is in [linux-dfir-commands.md](linux-dfir-commands.md).
+
 
 ## 4. Workflow: Falcon query to RTR to evidence
 
@@ -168,7 +168,7 @@ The full command list is in [linux-dfir-commands.md](linux-dfir-commands.md).
    | table([@timestamp, aid, ComputerName, UserName, TargetProcessId, ParentBaseFileName, SHA256HashData, CommandLine])
    ```
    Keep `ComputerName`, `aid` and `TargetProcessId`.
-2. **Check what else the process did** with `NewExecutableWritten`, `DnsRequest` and `NetworkConnectIP4` events that share `ContextProcessId` = that `TargetProcessId`. See [powershell-download-hunting.md](https://github.com/HaHashem/soc-hunting-queries/blob/main/crowdstrike-falcon/powershell-download-hunting.md).
+2. **Check what else the process did** with `NewExecutableWritten`, `DnsRequest` and `NetworkConnectIP4` events that share `ContextProcessId` = that `TargetProcessId`. 
 3. **Open an RTR session** on that host from the console (host management or the detection).
 4. **Confirm and collect:**
    ```
