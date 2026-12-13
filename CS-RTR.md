@@ -13,6 +13,7 @@ Real Time Response gives analysts a remote command line on a Falcon-protected ho
 Roles: **RO** = Read-Only Analyst, **AR** = Active Responder, **ADM** = Admin. A higher role includes the lower role's commands.
 
 ### Look around (RO)
+
 | Command | Use |
 |---|---|
 | `help` / `help <cmd>` | List commands, show syntax |
