@@ -35,6 +35,7 @@ Roles: **RO** = Read-Only Analyst, **AR** = Active Responder, **ADM** = Admin. A
 | `clear` | Clear the console screen |
 
 ### Collect and respond (AR)
+
 | Command | Use |
 |---|---|
 | `get <path>` | **Retrieve a file** from the host to the Falcon cloud, for download from the session. Files arrive in a protected archive, and the console shows how to open it |
@@ -47,6 +48,7 @@ Roles: **RO** = Read-Only Analyst, **AR** = Active Responder, **ADM** = Admin. A
 | `restart`, `shutdown` | **[changes system]** Power control. Prefer network containment to shutdown |
 
 ### Run your own tooling (ADM)
+
 | Command | Use |
 |---|---|
 | `put <file>` | Copy a file from the Falcon cloud file library to the host |
