@@ -5,6 +5,7 @@ Logs live in `C:\Windows\System32\winevt\Logs\`. Many events need the matching a
 ## Security log
 
 ### Logons and authentication
+
 | ID | Meaning | Look for |
 |---|---|---|
 | 4624 | Logon success | `LogonType` (2 interactive, 3 network, 4 batch, 5 service, 7 unlock, 8 network cleartext, 9 new credentials, 10 remote interactive, 11 cached), source IP, account |
@@ -19,6 +20,7 @@ Logs live in `C:\Windows\System32\winevt\Logs\`. Many events need the matching a
 | 4740 | Account locked out | Source of the lockout |
 
 ### Accounts and groups
+
 | ID | Meaning |
 |---|---|
 | 4720 / 4722 / 4725 / 4726 | User created / enabled / disabled / deleted |
@@ -27,6 +29,7 @@ Logs live in `C:\Windows\System32\winevt\Logs\`. Many events need the matching a
 | 4738 | User account changed |
 
 ### Persistence and execution
+
 | ID | Meaning |
 |---|---|
 | 4688 | Process creation. Needs "Include command line in process creation events" for the command line |
@@ -34,6 +37,7 @@ Logs live in `C:\Windows\System32\winevt\Logs\`. Many events need the matching a
 | 4698 / 4699 / 4702 | Scheduled task created / deleted / updated |
 
 ### Defense evasion and domain
+
 | ID | Meaning |
 |---|---|
 | 1102 | Security log cleared |
@@ -43,6 +47,7 @@ Logs live in `C:\Windows\System32\winevt\Logs\`. Many events need the matching a
 | 5140 / 5145 | Network share accessed / detailed file share access (admin shares) |
 
 ## System log
+
 | ID | Meaning |
 |---|---|
 | 7045 | New service installed (key for PsExec-style spread) |
@@ -72,6 +77,7 @@ Requires Sysmon installed and configured. Coverage depends on your configuration
 | 25 | Process tampering |
 
 ## PowerShell
+
 | Log | ID | Meaning |
 |---|---|---|
 | `Microsoft-Windows-PowerShell/Operational` | 4104 | Script block logging (deobfuscated code) |
@@ -82,6 +88,7 @@ Requires Sysmon installed and configured. Coverage depends on your configuration
 Script block logging and module logging must be enabled by policy.
 
 ## Remote Desktop
+
 | Log | ID | Meaning |
 |---|---|---|
 | `TerminalServices-RemoteConnectionManager/Operational` | 1149 | Successful network authentication for RDP, with the source address |
@@ -89,6 +96,7 @@ Script block logging and module logging must be enabled by policy.
 | `RemoteDesktopServices-RdpCoreTS/Operational` | 131 | Connection accepted, with client address |
 
 ## Task Scheduler (`Microsoft-Windows-TaskScheduler/Operational`)
+
 | ID | Meaning |
 |---|---|
 | 106 | Task registered |
@@ -96,6 +104,7 @@ Script block logging and module logging must be enabled by policy.
 | 200 / 201 | Action started / completed |
 
 ## Microsoft Defender (`Microsoft-Windows-Windows Defender/Operational`)
+
 | ID | Meaning |
 |---|---|
 | 1116 / 1117 | Malware detected / action taken |
@@ -104,6 +113,7 @@ Script block logging and module logging must be enabled by policy.
 | 5010 / 5012 | Scanning for malware / scanning for viruses disabled |
 
 ## WMI (`Microsoft-Windows-WMI-Activity/Operational`)
+
 | ID | Meaning |
 |---|---|
 | 5857 / 5860 / 5861 | Provider loaded / temporary event consumer registered / permanent event subscription created |
