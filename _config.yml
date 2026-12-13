@@ -3,3 +3,7 @@ description: Cybersecurity Projects, Labs, and Notes
 show_downloads: false
 google_analytics:
 theme: jekyll-theme-hacker
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
