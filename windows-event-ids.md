@@ -57,7 +57,6 @@ Logs live in `C:\Windows\System32\winevt\Logs\`. Many events need the matching a
 | 6005 / 6006 / 41 | Event log started (boot) / stopped (shutdown) / unexpected reboot |
 
 ## Sysmon (`Microsoft-Windows-Sysmon/Operational`)
-Requires Sysmon installed and configured. Coverage depends on your configuration.
 
 | ID | Meaning |
 |---|---|
