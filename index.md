@@ -30,4 +30,4 @@ The is a writeup of TryHackMe's Attacktive Directory CTF.
 
 # [DFIR Cheatsheet](./cheatsheet.html)
 
-Quick-reference sheets for incident response and digital forensics: where Windows keeps evidence, which event IDs matter, where attackers persist, and what to do in the first minutes of an investigation. Written as a working analyst's notes, kept short enough to use mid-investigation.
+Quick-reference sheets for incident response and digital forensics. 
