@@ -19,6 +19,7 @@ ls -l /proc/*/exe 2>/dev/null | grep -E "deleted|/tmp|/dev/shm"
 ```
 
 ## Logs
+
 | What | Debian / Ubuntu | RHEL / CentOS / Fedora |
 |---|---|---|
 | Authentication, sudo, SSH | `/var/log/auth.log` | `/var/log/secure` |
