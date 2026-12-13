@@ -14,6 +14,7 @@ Roles: **RO** = Read-Only Analyst, **AR** = Active Responder, **ADM** = Admin. A
 
 ### Look around (RO)
 | Command | Use |
+|---|---|
 | `help` / `help <cmd>` | List commands, show syntax |
 | `ls <path>` | List a directory. Use it for `C:\Users`, `C:\Windows\Temp`, startup folders, `C:\Windows\Prefetch` |
 | `cd <path>` | Change directory |
