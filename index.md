@@ -31,3 +31,7 @@ The is a writeup of TryHackMe's Attacktive Directory CTF.
 # [DFIR Cheatsheet](./cheatsheet.html)
 
 Quick-reference sheets for incident response and digital forensics. 
+
+# [Velociraptor Cheatsheet](./Velociraptor.html)
+
+Quick-reference sheets for Velociraptor. 
